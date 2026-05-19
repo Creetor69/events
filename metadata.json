@@ -1,0 +1,6 @@
+{
+  "name": "Utsav Luxury",
+  "description": "A cinematic, emotional Indian luxury event planning experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

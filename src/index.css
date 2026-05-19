@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #FEFAF6;
+  --color-cream: #FDF1E8;
+  --color-sandalwood: #E2B49A;
+  --color-muted-brown: #8C7A6B;
+  --color-accent-gold: #D4AF37;
+  --color-haldi-bg: #FEF9E7;
+  --color-pista-bg: #F1F8F1;
+  
+  --color-deep-maroon: #4A3728;
+  --color-marigold: #E2B49A;
+  --color-petal-pink: #FFB7C5;
+  --color-rose-gold: #E2B49A;
+  --color-pista: #A1BBA1;
+  --color-plum: #5E1914;
+  
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap');
+
+html, body {
+  background-color: var(--color-ivory);
+  color: var(--color-deep-maroon);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  position: relative;
+  transition: background-color var(--silk-speed, 1.2s) cubic-bezier(0.23, 1, 0.32, 1), 
+              color var(--silk-speed, 1.2s) cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.2;
+  background-image: radial-gradient(#F5E6D3 1px, transparent 1px);
+  background-size: 20px 20px;
+  z-index: -1;
+  transition: opacity var(--silk-speed, 1.2s) ease;
+}
+
+h1, h2, h3, h4, .font-serif {
+  font-family: var(--font-serif);
+  font-weight: 300;
+}
+
+.invitation-seal {
+  background: radial-gradient(circle, #FDF1E8 0%, #E2B49A 100%);
+  border: 1px solid #E2B49A;
+  box-shadow: 0 4px 20px rgba(226, 180, 154, 0.2);
+}
+
+/* Custom transitions for a silk-like feel */
+.silk-transition {
+  transition: all var(--silk-speed, 1.2s) cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.traditional-motif {
+  border: 1px solid #E2B49A;
+  opacity: 0.2;
+}
